@@ -1,0 +1,28 @@
+{
+  "name": "section20",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/KruezDerLeute/Project-Camp-Backend.git"
+  },
+  "keywords": [
+    "backend",
+    "api"
+  ],
+  "type": "module",
+  "author": "Naran Munkhbaatar",
+  "license": "ISC",
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "bugs": {
+    "url": "https://github.com/KruezDerLeute/Project-Camp-Backend/issues"
+  },
+  "homepage": "https://github.com/KruezDerLeute/Project-Camp-Backend#readme",
+  "devDependencies": {
+    "prettier": "3.8.4"
+  }
+}
